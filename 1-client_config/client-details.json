@@ -3,7 +3,9 @@
     "company_name": "Finvera",
     "phone_number": "+91 7485469854",
     "address": "123 Business Avenue,Mumbai, India",
-    "email":"info@finvera.com"
+    "email":"info@finvera.com",
+    "client_name_for_wb":"nrfi53878",
+    "client_project_name_for_wb":"nrfi53878"
   },
   "social_media_details": {
     "facebook": "",
